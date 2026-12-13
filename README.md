@@ -161,7 +161,7 @@ A technology-focused web experience built around clean presentation and practica
 
 <img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
 
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/profile-3d/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution profile"/>
+<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/profile-3d/profile-night-green.svg" width="100%" alt="3D contribution profile"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=millerthehacker22307&bg_color=07130F&color=55DDA0&line=279B70&point=C8F7DC&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
