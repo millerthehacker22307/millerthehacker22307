@@ -155,11 +155,11 @@ A technology-focused web experience built around clean presentation and practica
 </tr>
 </table>
 
-## `03 / CONTRIBUTION TOPOGRAPHY`
+## `03 / CONTRIBUTION RADAR`
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+<img src="assets/contribution-radar.svg" width="100%" alt="Contribution radar — 365-day signal map"/>
 
 <img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/profile-3d/profile-night-green.svg" width="100%" alt="3D contribution profile"/>
 
