@@ -3,6 +3,8 @@
   Username: millerthehacker22307
 -->
 
+<div align="center"><img src="./assets/matrix-terminal.svg" width="100%" alt="Matrix Terminal"/></div>
+
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:002B00,100:00FF41&height=8&section=header" width="100%"/>
@@ -41,14 +43,6 @@ I enjoy turning ideas into working products — from full-stack web applications
 
 **My approach:** Understand the problem. Build the solution. Test the limits. Improve continuously.
 
-## 📈 Contribution Activity
-
-<!-- Contribution Snake -->
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-<!-- 3D Contribution Graph -->
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/profile-3d-contrib/profile-night-green.svg" width="100%"/>
-
 ---
 
 ## `> tech_stack --list`
@@ -64,6 +58,33 @@ I enjoy turning ideas into working products — from full-stack web applications
 <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,git,github,vscode,linux,docker,vercel&theme=dark" />
 
 </div>
+
+---
+
+## `> github_metrics --live`
+
+<div align="center"><img src="./github-metrics.svg" width="100%" alt="GitHub Metrics Dashboard"/></div>
+
+---
+
+## `> cyber_network --topology`
+
+<div align="center"><img src="./assets/cyber-network.svg" width="100%" alt="Cybersecurity Engineering Network"/></div>
+
+---
+
+> project_command_center --launch
+
+<div align="center"><img src="./assets/project-command-center.svg" width="100%" alt="Mrityunjay Project Command Center"/></div>
+
+| Project | Link |
+|:---|:---|
+| Poshan | [poshan-gules.vercel.app](https://poshan-gules.vercel.app) |
+| CyberMind | [cybermind-frontend-tau.vercel.app](https://cybermind-frontend-tau.vercel.app) |
+| Miller Jarvis | [github.com/millerthehacker22307/miller-jarvis](https://github.com/millerthehacker22307/miller-jarvis) |
+| TechSutra | [tech-sutra-gilt.vercel.app](https://tech-sutra-gilt.vercel.app) |
+| Certificate Generator | [certificate-generator-woad-nine.vercel.app](https://certificate-generator-woad-nine.vercel.app) |
+| Command Center | [command-center-nine-mocha.vercel.app](https://command-center-nine-mocha.vercel.app) |
 
 ---
 
@@ -183,34 +204,9 @@ Contributing to open-source projects through documentation improvements and deve
 
 ---
 
-## `> github_stats --overview`
+## `> contribution_city --3D`
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=millerthehacker22307&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&ring_color=00FF41" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=millerthehacker22307&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=millerthehacker22307&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" />
-
-</div>
-
----
-
-## `> contribution_activity --visualize`
-
-<div align="center">
-
-### 🐍 CONTRIBUTION SNAKE
-
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-### 🧊 3D CONTRIBUTION GRAPH
-
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution graph"/>
-
-</div>
+<div align="center"><img src="./profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contribution city"/></div>
 
 ---
 
@@ -252,17 +248,8 @@ Contributing to open-source projects through documentation improvements and deve
 
 If you find something interesting in my work, feel free to explore, collaborate or connect.
 
+> SYSTEM ONLINE — BUILD. SECURE. INNOVATE.
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B00,50:00FF41,100:000000&height=120&section=footer" width="100%"/>
 
 </div>
-
-## 📈 Contribution Activity
-
-<!-- Contribution Snake -->
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-<!-- 3D Contribution Graph -->
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/profile-3d-contrib/profile-night-green.svg" width="100%"/>
-
-
-
