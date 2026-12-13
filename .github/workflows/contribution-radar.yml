@@ -1,0 +1,21 @@
+name: Generate contribution radar
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate contribution radar
+        run: python3 .github/scripts/generate_contribution_radar.py
+      - name: Commit updated radar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-radar.svg
+          git diff --cached --quiet || git commit -m "chore: update contribution radar"
+          git push
