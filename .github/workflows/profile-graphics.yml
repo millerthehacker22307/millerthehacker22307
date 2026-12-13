@@ -32,11 +32,13 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: millerthehacker22307
 
+      - name: Fix Permissions
+        run: sudo chown -R $USER:$USER dist profile-3d-contrib
+
       - name: Combine Graphics
         run: |
           mkdir -p dist/profile-3d-contrib
           cp -r profile-3d-contrib/. dist/profile-3d-contrib/
-
       - name: Publish Graphics
         uses: peaceiris/actions-gh-pages@v4
         with:
