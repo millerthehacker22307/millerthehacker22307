@@ -41,6 +41,14 @@ I enjoy turning ideas into working products — from full-stack web applications
 
 **My approach:** Understand the problem. Build the solution. Test the limits. Improve continuously.
 
+## 📈 Contribution Activity
+
+<!-- Contribution Snake -->
+<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+<!-- 3D Contribution Graph -->
+<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/profile-3d-contrib/profile-night-green.svg" width="100%"/>
+
 ---
 
 ## `> tech_stack --list`
@@ -247,3 +255,14 @@ If you find something interesting in my work, feel free to explore, collaborate 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:002B00,50:00FF41,100:000000&height=120&section=footer" width="100%"/>
 
 </div>
+
+## 📈 Contribution Activity
+
+<!-- Contribution Snake -->
+<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+<!-- 3D Contribution Graph -->
+<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/profile-3d-contrib/profile-night-green.svg" width="100%"/>
+
+
+
