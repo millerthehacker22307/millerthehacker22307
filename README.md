@@ -208,7 +208,7 @@ Contributing to open-source projects through documentation improvements and deve
 
 ### 🧊 3D CONTRIBUTION GRAPH
 
-<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/main/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution graph"/>
+<img src="https://raw.githubusercontent.com/millerthehacker22307/millerthehacker22307/output/profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D GitHub contribution graph"/>
 
 </div>
 
