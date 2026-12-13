@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="330" viewBox="0 0 420 330">
+<defs><radialGradient id="r"><stop stop-color="#1B5D40" stop-opacity=".35"/><stop offset="1" stop-color="#07130F" stop-opacity="0"/></radialGradient><linearGradient id="s"><stop stop-color="#55DDA0" stop-opacity="0"/><stop offset="1" stop-color="#55DDA0" stop-opacity=".45"/></linearGradient></defs>
+<rect width="420" height="330" rx="18" fill="#07130F"/><circle cx="210" cy="150" r="135" fill="url(#r)"/>
+<g transform="translate(210 150)" fill="none" stroke="#3C9D70" stroke-opacity=".55"><circle r="125"/><circle r="92"/><circle r="58"/><path d="M-135 0H135M0 -135V135M-95 -95L95 95M-95 95L95 -95" stroke-opacity=".25"/></g>
+<path d="M210 150 L210 25 A125 125 0 0 1 298 61 Z" fill="url(#s)"><animateTransform attributeName="transform" type="rotate" from="0 210 150" to="360 210 150" dur="5s" repeatCount="indefinite"/></path>
+<circle cx="210" cy="150" r="4" fill="#8BF0B8"/>
+<g fill="#8BF0B8"><circle cx="260" cy="80" r="3"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle><circle cx="145" cy="190" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="235" cy="210" r="2"/></g>
+<g font-family="monospace" fill="#77C99A" font-size="10"><text x="20" y="25">NODE SCAN / 04</text><text x="20" y="310">SIGNAL MONITORING</text><text x="400" y="310" text-anchor="end">ACTIVE</text></g>
+</svg>

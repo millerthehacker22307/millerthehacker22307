@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#081810"/><stop offset="1" stop-color="#173B2A"/></linearGradient><radialGradient id="g"><stop stop-color="#42D996" stop-opacity=".28"/><stop offset="1" stop-color="#42D996" stop-opacity="0"/></radialGradient></defs>
+<rect width="600" height="270" rx="16" fill="url(#b)"/><circle cx="480" cy="130" r="160" fill="url(#g)"/>
+<g stroke="#4CCB91" stroke-opacity=".24" fill="none"><path d="M0 220H600M0 45H600M400 0V270M520 0V270"/><path d="M340 215L410 150L465 175L540 80" stroke-width="2"/></g>
+<g fill="#5BE0A0"><circle cx="410" cy="150" r="4"/><circle cx="465" cy="175" r="4"/><circle cx="540" cy="80" r="4"/></g>
+<g font-family="Arial,sans-serif"><text x="32" y="48" fill="#73DFA9" font-size="13" letter-spacing="3">LAB PROJECT / 01</text><text x="32" y="125" fill="#F0FFF5" font-size="38" font-weight="700">POSHAN</text><text x="34" y="158" fill="#A9C9B6" font-size="16">Digital wellness & nutrition platform</text><text x="34" y="230" fill="#65B98C" font-family="monospace" font-size="11">SYSTEM PROFILE  //  OPEN SOURCE OF IDEAS</text></g>
+<g transform="translate(490 110)" fill="none" stroke="#62DCA0" stroke-width="2"><circle r="38"/><circle r="25" stroke-dasharray="4 5"/><path d="M-48 0H48M0 -48V48"/></g>
+</svg>
