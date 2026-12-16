@@ -1,62 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg"
-     width="500" height="500" viewBox="0 0 500 500">
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
   <defs>
     <radialGradient id="core">
-      <stop offset="0%" stop-color="#D1FAE5"/>
-      <stop offset="25%" stop-color="#34D399"/>
-      <stop offset="65%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#064E3B"/>
+      <stop offset="0%" stop-color="#D1FAE5"/><stop offset="25%" stop-color="#34D399"/>
+      <stop offset="65%" stop-color="#059669"/><stop offset="100%" stop-color="#064E3B"/>
     </radialGradient>
     <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#A7F3D0"/>
-      <stop offset="50%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#064E3B"/>
+      <stop stop-color="#A7F3D0"/><stop offset="50%" stop-color="#10B981"/><stop offset="100%" stop-color="#064E3B"/>
     </linearGradient>
-    <filter id="glow">
-      <feGaussianBlur stdDeviation="9" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
-
   <rect width="500" height="500" fill="#071B15" rx="30"/>
-
-  <circle cx="250" cy="250" r="150"
-          fill="none" stroke="#10B981"
-          stroke-opacity=".12" stroke-dasharray="3 10"/>
-
+  <circle cx="250" cy="250" r="150" fill="none" stroke="#10B981" stroke-opacity=".12" stroke-dasharray="3 10">
+    <animateTransform attributeName="transform" type="rotate" from="0 250 250" to="360 250 250" dur="40s" repeatCount="indefinite"/>
+  </circle>
   <g fill="none" stroke="url(#orbit)" stroke-width="2.5">
-    <ellipse cx="250" cy="250" rx="190" ry="72"
-             transform="rotate(-30 250 250)"/>
-    <ellipse cx="250" cy="250" rx="190" ry="72"
-             transform="rotate(30 250 250)"/>
-    <ellipse cx="250" cy="250" rx="190" ry="72"
-             transform="rotate(90 250 250)"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 250 250" to="360 250 250" dur="14s" repeatCount="indefinite"/>
+      <ellipse cx="250" cy="250" rx="190" ry="72" transform="rotate(-30 250 250)"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="360 250 250" to="0 250 250" dur="18s" repeatCount="indefinite"/>
+      <ellipse cx="250" cy="250" rx="190" ry="72" transform="rotate(30 250 250)"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 250 250" to="360 250 250" dur="22s" repeatCount="indefinite"/>
+      <ellipse cx="250" cy="250" rx="190" ry="72" transform="rotate(90 250 250)"/></g>
   </g>
-
   <g filter="url(#glow)">
-    <circle cx="250" cy="250" r="68"
-            fill="#10B981" opacity=".12"/>
-    <circle cx="250" cy="250" r="47"
-            fill="url(#core)"/>
-    <circle cx="235" cy="232" r="13"
-            fill="#ECFDF5" opacity=".8"/>
+    <circle cx="250" cy="250" r="68" fill="#10B981" opacity=".12">
+      <animate attributeName="r" values="58;78;58" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".08;.2;.08" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="250" cy="250" r="47" fill="url(#core)">
+      <animate attributeName="r" values="44;50;44" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="235" cy="232" r="13" fill="#ECFDF5" opacity=".8"/>
   </g>
-
   <g fill="#A7F3D0">
-    <circle cx="90" cy="156" r="5"/>
-    <circle cx="403" cy="180" r="4"/>
-    <circle cx="350" cy="375" r="5"/>
-    <circle cx="115" cy="350" r="3"/>
+    <circle r="5"><animateMotion dur="7s" repeatCount="indefinite" path="M60,250 a190,72 -30 1,0 380,0 a190,72 -30 1,0 -380,0"/></circle>
+    <circle r="4"><animateMotion dur="9s" repeatCount="indefinite" path="M60,250 a190,72 30 1,0 380,0 a190,72 30 1,0 -380,0"/></circle>
+    <circle r="5"><animateMotion dur="11s" repeatCount="indefinite" path="M250,60 a72,190 0 1,0 0,380 a72,190 0 1,0 0,-380"/></circle>
   </g>
-
-  <g fill="#D1FAE5" font-family="monospace"
-     font-size="12" letter-spacing="3" text-anchor="middle">
+  <g fill="#D1FAE5" font-family="monospace" font-size="12" letter-spacing="3" text-anchor="middle">
     <text x="250" y="445">NEXUS INTELLIGENCE CORE</text>
-    <text x="250" y="465" font-size="9" opacity=".6">
-      ENGINEERING · SECURITY · INNOVATION
-    </text>
+    <text x="250" y="465" font-size="9" opacity=".6">ENGINEERING · SECURITY · INNOVATION</text>
   </g>
 </svg>
