@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 900 260" width="900" height="260">
+  <defs>
+    <linearGradient id="line">
+      <stop stop-color="#064E3B"/>
+      <stop offset="50%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#064E3B"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="260" rx="18" fill="#071B15"/>
+
+  <g stroke="url(#line)" stroke-width="1.6" fill="none"
+     opacity=".8">
+    <path d="M80 130 L210 55 L360 130 L500 55 L660 130 L820 65"/>
+    <path d="M80 130 L210 205 L360 130 L500 205 L660 130 L820 195"/>
+    <path d="M210 55 L210 205 M500 55 L500 205 M660 130 L660 30"/>
+    <path d="M360 130 L360 30 M360 130 L360 230"/>
+    <path d="M660 130 L820 65 M660 130 L820 195"/>
+  </g>
+
+  <g fill="#34D399" filter="url(#glow)" opacity=".7">
+    <circle cx="80" cy="130" r="9"/>
+    <circle cx="210" cy="55" r="9"/>
+    <circle cx="210" cy="205" r="9"/>
+    <circle cx="360" cy="130" r="13"/>
+    <circle cx="500" cy="55" r="9"/>
+    <circle cx="500" cy="205" r="9"/>
+    <circle cx="660" cy="130" r="13"/>
+    <circle cx="820" cy="65" r="9"/>
+    <circle cx="820" cy="195" r="9"/>
+  </g>
+
+  <g fill="#A7F3D0">
+    <circle cx="80" cy="130" r="4"/>
+    <circle cx="210" cy="55" r="4"/>
+    <circle cx="210" cy="205" r="4"/>
+    <circle cx="360" cy="130" r="7"/>
+    <circle cx="500" cy="55" r="4"/>
+    <circle cx="500" cy="205" r="4"/>
+    <circle cx="660" cy="130" r="7"/>
+    <circle cx="820" cy="65" r="4"/>
+    <circle cx="820" cy="195" r="4"/>
+  </g>
+
+  <circle r="4" fill="#ECFDF5">
+    <animateMotion dur="5s" repeatCount="indefinite"
+      path="M80 130 L210 55 L360 130 L500 55 L660 130 L820 65"/>
+  </circle>
+
+  <circle r="4" fill="#ECFDF5">
+    <animateMotion dur="6s" repeatCount="indefinite"
+      path="M820 195 L660 130 L500 205 L360 130 L210 205 L80 130"/>
+  </circle>
+
+  <g fill="#6EE7B7" font-family="monospace"
+     font-size="10" letter-spacing="2">
+    <text x="30" y="30">NETWORK TOPOLOGY / ACTIVE NODES</text>
+    <text x="30" y="245" opacity=".55">NEXUS / SYSTEMS INTELLIGENCE</text>
+  </g>
+</svg>
