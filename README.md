@@ -37,7 +37,8 @@ Integrated B.Tech + M.Tech in Cyber Security at **UPSIFS, Lucknow** — building
 <tr>
 <td width="50%" valign="top">
 
-#### 01 / DEVELOPMENT
+<img src="./assets/div-development.svg" width="100%" alt="Development — animated 3D stack"/>
+
 Scalable, intuitive digital products — designed, built and deployed end to end.
 - Full-stack web development & REST APIs
 - Modern application architecture
@@ -47,10 +48,13 @@ Scalable, intuitive digital products — designed, built and deployed end to end
 - Deployment on Vercel, CI via GitHub Actions
 
 `Next.js` `React` `Node.js` `FastAPI` `Tailwind`
+
+**6+ live products** · REST APIs · PWA · CI/CD
 </td>
 <td width="50%" valign="top">
 
-#### 02 / CYBERSECURITY
+<img src="./assets/div-cyber.svg" width="100%" alt="Cybersecurity — animated shield network"/>
+
 Defensive security and resilient systems — my core discipline.
 - **Blue Team Head, UPSIFS** — leading the institute team
 - Defensive security & security analysis
@@ -60,12 +64,15 @@ Defensive security and resilient systems — my core discipline.
 - Secure-by-design development practices
 
 `Blue Team` `Threat Intel` `PQC` `Network Analysis`
+
+**Blue Team Head** · 2,191-incident dashboard · CERT tracking
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### 03 / EMERGING TECH
+<img src="./assets/div-emerging.svg" width="100%" alt="Emerging tech — animated AI quantum orbits"/>
+
 Technologies shaping tomorrow, explored through working prototypes.
 - Artificial intelligence & intelligent automation
 - Data-driven systems & visualisation
@@ -75,10 +82,13 @@ Technologies shaping tomorrow, explored through working prototypes.
 - Local-first & privacy-aware tooling
 
 `AI` `Data Viz` `Automation` `Quantum Basics`
+
+**AI prototypes** · automation pipelines · privacy-first
 </td>
 <td width="50%" valign="top">
 
-#### 04 / ENGINEERING
+<img src="./assets/div-engineering.svg" width="100%" alt="Engineering — animated gears blueprint"/>
+
 Turning ideas into functional, shipped products.
 - Problem solving — **288+ LeetCode problems solved**
 - Data structures & algorithms, daily practice
@@ -88,6 +98,8 @@ Turning ideas into functional, shipped products.
 - Documentation-first engineering
 
 `DSA` `System Design` `Open Source` `Git`
+
+**288+ LeetCode** · 1 PR merged · 2 PRs in review
 </td>
 </tr>
 </table>

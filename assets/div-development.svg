@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="180" viewBox="0 0 800 180">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071B15"/><stop offset=".55" stop-color="#0B3022"/><stop offset="1" stop-color="#071B15"/></linearGradient>
+<linearGradient id="em" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A7F3D0"/><stop offset=".5" stop-color="#34D399"/><stop offset="1" stop-color="#059669"/></linearGradient>
+<radialGradient id="core"><stop offset="0" stop-color="#ECFDF5"/><stop offset=".4" stop-color="#34D399"/><stop offset="1" stop-color="#064E3B"/></radialGradient>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="800" height="180" rx="18" fill="url(#bg)"/>
+<g stroke="#10B981" stroke-opacity=".14"><path d="M0 0V180"/><path d="M50 0V180"/><path d="M100 0V180"/><path d="M150 0V180"/><path d="M200 0V180"/><path d="M250 0V180"/><path d="M300 0V180"/><path d="M350 0V180"/><path d="M400 0V180"/><path d="M450 0V180"/><path d="M500 0V180"/><path d="M550 0V180"/><path d="M600 0V180"/><path d="M650 0V180"/><path d="M700 0V180"/><path d="M750 0V180"/><path d="M800 0V180"/><path d="M0 0H800"/><path d="M0 45H800"/><path d="M0 90H800"/><path d="M0 135H800"/><path d="M0 180H800"/></g>
+<g fill="#34D399" opacity=".55"><circle cx="60" cy="30" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="180" cy="150" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="330" cy="25" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="520" cy="155" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="680" cy="35" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/></circle><circle cx="750" cy="140" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><circle cx="430" cy="160" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle><circle cx="240" cy="20" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle></g>
+<g filter="url(#glow)">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3s" repeatCount="indefinite"/>
+<polygon points="560,55 660,25 760,55 660,85" fill="#065F46" stroke="#34D399"/>
+<polygon points="560,55 660,85 660,115 560,85" fill="#064E3B" stroke="#10B981"/>
+<polygon points="660,85 760,55 760,85 660,115" fill="#0B3022" stroke="#34D399"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="3s" begin=".4s" repeatCount="indefinite"/>
+<polygon points="585,42 660,20 735,42 660,64" fill="#10B981" fill-opacity=".35" stroke="#A7F3D0"/></g>
+<text x="505" y="115" font-family="monospace" font-size="54" fill="#34D399">&lt;/&gt;<animate attributeName="opacity" values=".5;1;.5" dur="2.5s" repeatCount="indefinite"/></text>
+<circle r="5" fill="#ECFDF5"><animateMotion dur="5s" repeatCount="indefinite" path="M500 140 L600 90 L700 140 L760 90"/></circle></g>
+<g font-family="monospace" fill="#D1FAE5"><text x="36" y="62" font-size="25" font-weight="bold" letter-spacing="3">01 / DEVELOPMENT</text>
+<text x="38" y="92" font-size="13" letter-spacing="2" opacity=".75">BUILD · SHIP · SCALE</text>
+<rect x="38" y="112" width="180" height="4" rx="2" fill="url(#em)"><animate attributeName="width" values="60;220;60" dur="4s" repeatCount="indefinite"/></rect></g>
+</svg>
