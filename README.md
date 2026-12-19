@@ -240,3 +240,4 @@ My own operating system for study and life: syllabus tracker, streaks & goals, p
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:071B15,50:0B3022,100:071B15&height=10&section=footer" width="100%" alt=""/>
 <br/><sub>© MRITYUNJAY MISHRA · NEXUS INTELLIGENCE DIVISION · LUCKNOW, INDIA</sub>
 </div>
+
