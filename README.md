@@ -99,7 +99,7 @@ Turning ideas into functional, shipped products.
 
 `DSA` `System Design` `Open Source` `Git`
 
-**288+ LeetCode** · 2 PRs merged · 1 PR in review
+**288+ LeetCode** · 4 PRs merged · 1 PR in review
 </td>
 </tr>
 </table>
@@ -176,6 +176,8 @@ My own operating system for study and life: syllabus tracker, streaks & goals, p
 <tr><td>Blue Team Head — Cyber Security, UPSIFS</td><td>🟢 Active role</td><td>Institute team leadership</td></tr>
 <tr><td>Apache ShenYu Website — fixed 16 dead documentation links</td><td>✅ PR merged 13 Dec 2026</td><td><a href="https://github.com/apache/shenyu-website/pull/1197">shenyu-website #1197</a></td></tr>
 <tr><td>Grafana gcx — documented <code>--json</code> output shapes</td><td>✅ PR merged 16 Dec 2026</td><td><a href="https://github.com/grafana/gcx/pull/2064">grafana/gcx #2064</a></td></tr>
+<tr><td>Apache ShenYu Website — fixed locale links, hashed image URLs &amp; MDX braces in news posts</td><td>✅ PR merged 28 Dec 2026</td><td><a href="https://github.com/apache/shenyu-website/pull/1205">shenyu-website #1205</a></td></tr>
+<tr><td>Apache ShenYu Website — fixed locale &amp; http links in blog posts</td><td>✅ PR merged 29 Dec 2026</td><td><a href="https://github.com/apache/shenyu-website/pull/1206">shenyu-website #1206</a></td></tr>
 <tr><td>Microsoft winget-pkgs — new package submission</td><td>🟡 PR open, validated, awaiting review</td><td><a href="https://github.com/microsoft/winget-pkgs/pull/505209">winget-pkgs #505209</a></td></tr>
 <tr><td>LeetCode problem solving</td><td>✅ 288+ solved</td><td>Daily Challenge + Easy + Medium routine</td></tr>
 <tr><td>6+ live products deployed on Vercel</td><td>🟢 Live</td><td>Poshan · TechSutra · Cyber Diplomacy · Certificate Generator · CyberMind · Command Center</td></tr>
